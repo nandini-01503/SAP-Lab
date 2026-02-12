@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ca72b1, #a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 360px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #a78bfa;
+  color: white;
+  cursor: pointer;
+  margin: 4px 0;
+}
+
+.toggle span {
+  color: #7c3aed;
+  cursor: pointer;
+}
+
+.captcha {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.dashboard {
+  width: 90%;
+  max-width: 1100px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  margin: 15px 0;
+}
+
+nav button {
+  margin-right: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.product {
+  background: #fdf2f8;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.search {
+  margin-bottom: 15px;
+}
+
+.order {
+  background: #eef2ff;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #22c55e;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
